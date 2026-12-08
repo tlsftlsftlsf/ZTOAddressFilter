@@ -1,0 +1,10 @@
+Package: com.tlsf.ztoaddressfilter
+Name: ZTOAddressFilter
+Version: 2.3.1
+Architecture: iphoneos-arm64
+Description: 中通掌中通有发未派增强插件（免 MITM：不在关键词列表里的包裹自动置顶高亮且不过滤，时效/增值/重件自动排序，仅在有发未派页显示极简配置入口）
+Maintainer: tlsf
+Author: tlsf
+Section: Tweaks
+Tag: role::hacker, purpose::extension
+Depends: firmware (>= 15.0)
